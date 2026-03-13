@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apani Shope | सबसे सस्ता सबसे अच्छा</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <h1>Apani Shope</h1>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" id="product-search" placeholder="सामान खोजें (जैसे: shoes, watch)...">
+                <button type="button" id="search-btn"><i class="fas fa-search"></i></button>
+            </div>
+
+            <nav class="nav-elements">
+                <ul>
+                    <li><a href="#">होम</a></li>
+                    <li><a href="#">कैटेगरी</a></li>
+                    <li><a href="#"><i class="fas fa-user"></i> अकाउंट</a></li>
+                    <li>
+                        <a href="#" class="cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="badge">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>दिवाली महा सेल!</h1>
+            <p>इलेक्ट्रॉनिक्स और कपड़ों पर 50% तक की भारी छूट।</p>
+            <a href="#product-list" class="btn-shop">अभी खरीदें</a>
+        </div>
+    </section>
+
+    <section class="product-section" id="product-list">
+        <h2 class="section-title">हमारे खास प्रोडक्ट्स</h2>
+        <div class="product-container">
+            <div class="product-card" data-name="smart watch स्मार्ट वॉच">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Watch">
+                <h3>स्मार्ट वॉच</h3>
+                <p class="price">₹1,999</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-name="headphone हेडफोन">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Headphone">
+                <h3>हेडफोन</h3>
+                <p class="price">₹999</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-card" data-name="shoes जूते स्पोर्ट्स">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Shoes">
+                <h3>स्पोर्ट्स शूज</h3>
+                <p class="price">₹2,499</p>
+                <button class="add-btn">Add to Cart</button>
+            </div>
+        </div>
+        <p id="no-product" style="display: none; text-align: center; margin-top: 20px;">क्षमा करें, यह सामान उपलब्ध नहीं है।</p>
+    </section>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>Apani Shope</h2>
+                <p>आपका अपना भरोसेमंद स्टोर।</p>
+            </div>
+            <div class="footer-box">
+                <h3>संपर्क करें</h3>
+                <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                <p><i class="fas fa-envelope"></i> help@apanishope.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Apani Shope - All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
